@@ -1,8 +1,6 @@
 import {
-  "mizchi/lib" @lib,
+  "mizchi/lib",
   "moonbitlang/async",
 }
 
-options(
-  "is-main": true,
-)
+pkgtype(kind: "executable")
