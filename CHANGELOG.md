@@ -4,6 +4,8 @@ All notable changes to this project should be documented in this file.
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-01
+
 ### Added
 
 - Property-based test example with `moonbitlang/quickcheck`
@@ -15,7 +17,8 @@ All notable changes to this project should be documented in this file.
 - GitHub Actions CI now verifies formatting and generated `.mbti` files
 - CI now runs `native` checks on both Ubuntu and macOS
 - Root README now links to the latest MoonBit update and QuickCheck reference
-- `moon.mod.json` now points `readme` to `src/README.mbt.md`
+- Module metadata points to `src/README.mbt.md`
+- The template builds and tests with MoonBit 1.0 RC1
 
 ### Fixed
 
