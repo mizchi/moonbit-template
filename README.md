@@ -9,15 +9,13 @@ Clone this repository and start coding:
 ```bash
 git clone https://github.com/mizchi/moonbit-template my-project
 cd my-project
+moon update
 ```
 
-Update `moon.mod.json` with your module name:
+Set your module name in `moon.mod`.
 
-```json
-{
-  "name": "your-username/your-project",
-  ...
-}
+```toml
+name = "your-username/your-project"
 ```
 
 ### Post-install
@@ -54,7 +52,7 @@ just release-check-all  # release check on js + native
 
 ```
 my-project/
-├── moon.mod.json      # Module configuration
+├── moon.mod           # Module configuration
 ├── src/
 │   ├── moon.pkg       # Package configuration
 │   ├── lib.mbt        # Library code
@@ -83,7 +81,7 @@ my-project/
 
 ## Recommended Reading
 
-- Latest MoonBit update as of 2026-03-08: [MoonBit 0.8.0 Released (2026-02-09)](https://www.moonbitlang.com/updates/moonbit-0-8-0-release)
+- [MoonBit 1.0 release candidate](https://www.moonbitlang.com/blog/moonbit-1-0-rc)
 - Property testing reference: [moonbitlang/quickcheck](https://github.com/moonbitlang/quickcheck)
 
 ## CLI Tool Template
@@ -105,7 +103,7 @@ The `feat/cli` branch includes:
 
 Before tagging a release:
 
-1. Update `moon.mod.json` version and metadata (`repository`, `keywords`, `description`)
+1. Update `moon.mod` version and metadata (`repository`, `keywords`, `description`)
 2. Update `CHANGELOG.md`
 3. Run `just release-check-all`
 4. Create annotated tag (for example: `git tag -a v0.2.0 -m "Release v0.2.0"`)

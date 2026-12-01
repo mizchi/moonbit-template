@@ -2,9 +2,9 @@
 package "mizchi/lib"
 
 // Values
-pub fn fib(Int) -> Int64
+pub fn fib(Int32) -> Int64
 
-pub fn sum(data~ : Array[Int], start? : Int, length? : Int) -> Int
+pub fn sum(data~ : Array[Int32], start? : Int32, length? : Int32) -> Int32
 
 // Errors
 
@@ -13,4 +13,3 @@ pub fn sum(data~ : Array[Int], start? : Int, length? : Int) -> Int
 // Type aliases
 
 // Traits
-

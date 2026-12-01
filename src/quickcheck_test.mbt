@@ -1,6 +1,6 @@
 ///|
-fn prop_sum_reverse_invariant(data : Array[Int]) -> Bool {
-  sum(data~) == sum(data=data.rev())
+fn prop_sum_reverse_invariant(data : Array[Int32]) -> Bool {
+  @lib.sum(data~) == @lib.sum(data=data.rev())
 }
 
 ///|

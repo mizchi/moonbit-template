@@ -11,8 +11,8 @@ MoonBit template module.
 ```mbt check
 ///|
 test {
-  inspect(fib(10), content="89")
-  inspect(sum(data=[1, 2, 3, 4, 5]), content="15")
+  inspect(@lib.fib(10), content="89")
+  inspect(@lib.sum(data=[1, 2, 3, 4, 5]), content="15")
 }
 ```
 
@@ -24,5 +24,5 @@ test {
 
 ## Recommended Reading
 
-- [MoonBit 0.8.0 Released](https://www.moonbitlang.com/updates/moonbit-0-8-0-release)
+- [MoonBit 1.0 release candidate](https://www.moonbitlang.com/blog/moonbit-1-0-rc)
 - [moonbitlang/quickcheck](https://github.com/moonbitlang/quickcheck)

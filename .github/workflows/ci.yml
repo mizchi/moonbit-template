@@ -61,5 +61,7 @@ jobs:
         run: moon update
       - name: Moon check
         run: just target=${{ matrix.target }} check
+      - name: Moon build
+        run: moon build --target ${{ matrix.target }}
       - name: Moon test
         run: just target=${{ matrix.target }} test
